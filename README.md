@@ -9,7 +9,6 @@ and resolved efficiently through an admin panel.
 ✔ Ticket creation and tracking  
 ✔ Role-based access (Admin / Agent / User)  
 ✔ Spring Boot backend with REST APIs  
-✔ Angular frontend for UI  
 ✔ Email & notification support  
 ✔ Audit logs and reporting  
 
@@ -17,7 +16,6 @@ and resolved efficiently through an admin panel.
 - Java 17
 - Spring Boot
 - REST APIs
-- MySQL / MS SQL
-- Angular
+- MySQL
 - JWT Authentication
 
